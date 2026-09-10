@@ -1,2 +1,2 @@
 # Neonatal-mortality
-This study combines UNHCR displacement and UN IGME neonatal mortality data across ~170 countries (2016–2023) to assess whether changes in refugee and IDP burdens are associated with changes in child mortality, using pooled OLS and two-way fixed-effects models.
+This study examines whether refugee and internally displaced person (IDP) burdens were associated with child mortality. I merged UNHCR displacement figures with UN IGME mortality estimates for about 170 countries from 2016 to 2023 and estimated pooled ordinary least squares and two-way fixed-effects models. In the fixed-effects specification, a rise in refugee and IDP burden was associated with higher neonatal mortality (β = 0.209, p < 0.001).
